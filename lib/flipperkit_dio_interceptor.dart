@@ -38,7 +38,7 @@ class FlipperKitDioInterceptor extends InterceptorsWrapper {
 
   @override
   void onError(
-      DioError err,
+      DioException err,
       ErrorInterceptorHandler handler,
       ) async {
     if (err.response != null) {

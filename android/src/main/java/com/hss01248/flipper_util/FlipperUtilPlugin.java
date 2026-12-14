@@ -20,7 +20,7 @@ public class FlipperUtilPlugin implements FlutterPlugin, MethodCallHandler {
   public void onAttachedToEngine(@NonNull FlutterPluginBinding flutterPluginBinding) {
     channel = new MethodChannel(flutterPluginBinding.getBinaryMessenger(), "flipper_util");
     channel.setMethodCallHandler(this);
-    FlipperPigeon.FlipperDioApi.setup(flutterPluginBinding.getFlutterEngine().getDartExecutor().getBinaryMessenger(),
+    FlipperPigeon.FlipperDioApi.setup(flutterPluginBinding.getBinaryMessenger(),
             new FlipperDioImpl());
   }
 
