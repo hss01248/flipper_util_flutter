@@ -1,6 +1,7 @@
-# 1.0.4
+# 2.0.0
 
-* Support dio 5 (`DioException`)
+**BREAKING:** requires `dio` ^5 (`DioError` → `DioException`).
+
 * Fix Flutter embedding messenger setup for newer engines
 * Raise SDK upper bound to `<4.0.0`
 * Add Android `namespace` for AGP 8
