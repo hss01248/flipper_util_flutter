@@ -1,3 +1,10 @@
+# 1.0.4
+
+* Support dio 5 (`DioException`)
+* Fix Flutter embedding messenger setup for newer engines
+* Raise SDK upper bound to `<4.0.0`
+* Add Android `namespace` for AGP 8
+
 ## 0.0.1
 
 * TODO: Describe initial release.
